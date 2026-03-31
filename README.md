@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Dhruv Sharma 👋
 
-<!--
-**dhruvsharma2607/dhruvsharma2607** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Branch: Computer Science and Enginnering (Core) 
+📅 Year: 1st Year  
 
-Here are some ideas to get you started:
+💡 About Me:  
+I am passionate about learning AI and Machine Learning, and I hope to gain strong problem-solving skills and real-world project experience through this field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals:
+- Improve coding skills  
+- Work on AI/ML projects  
+- Learn new technologies  
+
+📫 Connect with me:
+Linkedin: https://www.linkedin.com/in/dhruv-sharma-626572388
+Gmail: dhruvsharmakota2607@gmail.com
